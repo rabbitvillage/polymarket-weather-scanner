@@ -1,0 +1,25 @@
+# Secrets (none are needed today, but never commit them)
+.env
+.env.*
+
+# Runtime output: paper-trading ledger, plan log, backtest raw data
+ledger.json
+plans.jsonl
+backtest_results/
+results/bt*/
+*.log
+*.db
+*.sqlite
+*.sqlite3
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Other
+node_modules/
+.DS_Store
